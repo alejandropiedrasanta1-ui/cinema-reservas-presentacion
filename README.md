@@ -122,4 +122,32 @@ La app revisa el [repositorio de descargas](https://github.com/AlejandroPiedrasa
 
 ---
 
+<details>
+<summary><b>Código fuente: estructura y cómo compilar</b></summary>
+
+### Estructura
+
+| Carpeta | Contenido |
+|---|---|
+| `app_servidor/` | Servidor (FastAPI) + pantallas compiladas (`build/`), licencia (`license_core.py`) y sincronización con Comprobantes |
+| `frontend/` | Código de las pantallas (React + Vite) |
+| `constructor_instalador/` | Instalador y lanzador de Windows. Interfaz web en `ui_web/` (HTML + Tailwind) |
+| `constructor_instalador_mac/` | App y `.dmg` de macOS (`build_mac.sh`) |
+| `modo_desarrollo/` | Servidor y pantallas con recarga en vivo, sin licencia |
+| `.github/workflows/` | Fabrica y prueba los `.dmg` de Mac en GitHub Actions |
+| `docs/capturas/` | Capturas de esta portada |
+
+### Compilar
+
+- **Windows:** `constructor_instalador/build.ps1` genera `CinemaReservas-<versión>-Setup.exe`.
+  Requiere `pip install PySide6 pyinstaller pywebview` y el Python embebido
+  `python-3.12.10-embed-amd64.zip` (de python.org) en `constructor_instalador/python-embed/`.
+- **Mac:** en un Mac, `constructor_instalador_mac/build_mac.sh` (ver [LEEME_MAC.md](constructor_instalador_mac/LEEME_MAC.md)),
+  o en GitHub: *Actions → Instalador macOS → Run workflow*.
+- **Pantallas:** `modo_desarrollo/compilar_pantallas.ps1` compila `frontend/` a `app_servidor/build/`.
+
+La app necesita una licencia válida para abrirse; el modo desarrollo la omite (`CP_DEV_NO_LICENSE=1`).
+
+</details>
+
 <div align="center"><sub>Hecho por <b>Cinema Productions</b> · Guatemala</sub></div>

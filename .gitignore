@@ -1,0 +1,48 @@
+# datos y secretos: nunca al repo
+.env
+*.env
+cinema_data.json
+backups/
+uploads/
+logs/
+ssl/
+license.json
+server_log.txt
+error_log.txt
+
+# compilacion
+__pycache__/
+*.pyc
+constructor_instalador/_build/
+constructor_instalador/_tailwind/
+constructor_instalador/python-embed/
+constructor_instalador_mac/build/
+constructor_instalador_mac/dist/
+node_modules/
+*.dmg
+*.exe
+
+# pantallas (frontend)
+frontend/node_modules/
+frontend/build/
+frontend/node_modules.tar.gz
+
+modo_desarrollo/_python/
+
+# privado / local (no subir)
+_archivo/
+_archivo_NO_SUBIR/
+.cf/
+desktop.ini
+*.log
+*.bak
+*.danado-*.json
+.db_override
+ubicacion_datos.json
+comprobantes_sync.json
+capturas_mac_*/
+propuestas_nueva_reserva/
+frontend/_respaldo_*/
+app_servidor/libs/
+app_servidor/launcher.pyw
+error_reports.log
