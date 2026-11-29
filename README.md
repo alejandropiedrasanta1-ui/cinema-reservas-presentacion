@@ -8,12 +8,12 @@
 Reservas, calendario, pagos del equipo y metas de ventas en un solo lugar,
 100 % en tu computadora.
 
-[![Última versión](https://img.shields.io/github/v/release/AlejandroPiedrasanta/cinema-reservas-releases?label=versi%C3%B3n&color=7c3aed)](https://github.com/AlejandroPiedrasanta/cinema-reservas-releases/releases/latest)
+[![Última versión](https://img.shields.io/github/v/release/alejandropiedrasanta1-ui/cinema-reservas?label=versi%C3%B3n&color=7c3aed)](https://github.com/alejandropiedrasanta1-ui/cinema-reservas/releases/latest)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-111?logo=apple&logoColor=white)
 ![Licencia perpetua](https://img.shields.io/badge/licencia-perpetua-ec4899)
 
-[**⬇️ Descargar**](https://github.com/AlejandroPiedrasanta/cinema-reservas-releases/releases/latest) · [**🛒 Comprar licencia**](https://cinemaproductions.gumroad.com/l/Cinemaflow) · [Cómo funciona](#cómo-funciona) · [Preguntas frecuentes](#preguntas-frecuentes)
+[**⬇️ Descargar**](https://github.com/alejandropiedrasanta1-ui/cinema-reservas/releases/latest) · [**🛒 Comprar licencia**](https://cinemaproductions.gumroad.com/l/Cinemaflow) · [Cómo funciona](#cómo-funciona) · [Preguntas frecuentes](#preguntas-frecuentes)
 
 <br>
 
@@ -59,7 +59,7 @@ Reservas, calendario, pagos del equipo y metas de ventas en un solo lugar,
 ## Cómo funciona
 
 1. **Compra la licencia** en [Gumroad](https://cinemaproductions.gumroad.com/l/Cinemaflow). La clave te llega por correo.
-2. **Descarga el instalador** de tu sistema desde [Releases](https://github.com/AlejandroPiedrasanta/cinema-reservas-releases/releases/latest):
+2. **Descarga el instalador** de tu sistema desde [Releases](https://github.com/alejandropiedrasanta1-ui/cinema-reservas/releases/latest):
 
    | Sistema | Archivo |
    |---|---|
